@@ -1,0 +1,14 @@
+{
+  "update": {
+    "url": "https://kuko53348.github.io/Leyes-de-transito/",
+    "mode": "prompt",
+    "channel": "stable",
+    "mandatory": false,
+    "minNativeVersion": "0.0.0",
+    "notes": "",
+    "assets": [
+      "assets/**/*.png",
+      "assets/**/*.webp"
+    ]
+  }
+}

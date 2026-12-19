@@ -1,0 +1,50 @@
+{
+  "name": "Leyes de Tránsito",
+  "short_name": "Leyes de Tránsito",
+  "description": "Licencia de conducir Clase B: el libro CONASET 2026, señales, quiz y simulacro.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay"],
+  "theme_color": "#18181b",
+  "background_color": "#18181b",
+  "orientation": "any",
+  "splash_screens": [
+    {
+      "src": "./assets/splash.webp",
+      "sizes": "1024x1792",
+      "type": "image/png",
+      "label": "Leyes de Tránsito"
+    }
+  ],
+  "icons": [
+    {
+      "src": "./src/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./src/assets/icon-192-maskable.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./src/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./src/assets/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "launch_handler": {
+    "client_mode": "focus-existing"
+  },
+  "handle_links": "preferred"
+}
