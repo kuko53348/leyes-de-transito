@@ -2,7 +2,7 @@
 // The welcome. A full-bleed photograph of the road, one sentence and one button:
 // the root is a stage, not a menu, so the whole screen is the commercial hook and
 // the ask sits at the bottom where the thumb already is.
-import { Column, Row, Text, Button, Image, Stack, colors, goTo } from 'flet-box';
+import { Column, Row, Text, Button, Image, Stack, Container, colors, goTo } from 'flet-box';
 import { useWide, Pill } from '../components/ui.js';
 
 // The photograph is bright at the horizon and bright on the road, so the scrim is
@@ -87,9 +87,12 @@ export const RootScreen = () => {
                 alt: 'Conductor sonriendo camino a Santiago al atardecer, con la cordillera de fondo',
                 fit: 'cover',
                 width: '100%',
-                height: '100%',
-                maskImage: SCRIM
+                height: '100%'
             }),
+            // The scrim is painted over the photo, never as a mask: a mask makes
+            // the photo itself transparent, and the wallpaper behind it shows
+            // through as symbols on top of the driver.
+            Container({ width: '100%', height: '100%', bgImage: SCRIM }),
             Column({
                 width: '100%',
                 height: '100%',

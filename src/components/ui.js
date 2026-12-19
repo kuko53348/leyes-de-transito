@@ -18,7 +18,9 @@ export const Page = ({ children, gap = 24, wide = false }) => {
         width: '100%',
         overflow: 'auto',
         padding: isWide ? 32 : 16,
-        backgroundColor: colors.background,
+        // Transparent on purpose: the shell paints the wallpaper and this page
+        // sits on top of it - an opaque page hid it (and flashed as a ghost
+        // when the content repainted on a press).
         child: Column({
             width: '100%',
             maxWidth: wide ? 1024 : 880,

@@ -7,6 +7,7 @@ import { runApp, Scaffold, colors, useState, atLeast, onBreakpointChange } from 
 // with the framework's own palette, and the file that looks like the design
 // system is decoration.
 import './database/themes.js';
+import { backgroundPattern } from './database/backgrounds.js';
 import { touchDaily } from './services/progress.js';
 import { AppBarComponent } from './components/layouts/AppBarComponent.js';
 import { DrawerMenu } from './components/layouts/DrawerMenu.js';
@@ -71,7 +72,12 @@ const MyApp = () => {
         leftNavBar: wide ? () => Sidebar() : false,
         leftNavBarWidth: 256,
         closeDrawerOnNavigate: true,
-        backgroundColor: colors.background
+        backgroundColor: colors.background,
+        // The wallpaper behind every screen, stretched to cover the viewport.
+        bgImage: backgroundPattern(),
+        bgRepeat: 'no-repeat',
+        bgSize: 'cover',
+        bgPosition: 'center'
     });
 };
 
